@@ -1,0 +1,1624 @@
+[
+  {
+    "code": "01",
+    "nom": "Ain",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "02",
+    "nom": "Aisne",
+    "production_kt": 1750,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 59,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "03",
+    "nom": "Allier",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "04",
+    "nom": "Alpes-de-Haute-Provence",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "05",
+    "nom": "Hautes-Alpes",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "06",
+    "nom": "Alpes-Maritimes",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "07",
+    "nom": "Ardèche",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "08",
+    "nom": "Ardennes",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "09",
+    "nom": "Ariège",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "10",
+    "nom": "Aube",
+    "production_kt": 1050,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 51,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "11",
+    "nom": "Aude",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "12",
+    "nom": "Aveyron",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "13",
+    "nom": "Bouches-du-Rhône",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "14",
+    "nom": "Calvados",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "15",
+    "nom": "Cantal",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "16",
+    "nom": "Charente",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "17",
+    "nom": "Charente-Maritime",
+    "production_kt": 880,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 50,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "18",
+    "nom": "Cher",
+    "production_kt": 1100,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 52,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": [
+      {
+        "titre": "En Chine, c’est la grande mode des tracteurs à 1 000 chevaux... et plus !",
+        "lien": "https://www.terre-net.fr/tracteur/article/905533/en-chine-c-est-la-grande-mode-des-tracteurs-a-1-000-chevaux-et-plus",
+        "resume": "Le 9DX, présenté par Zoomlion, est annoncé à 1 600 chevaux. Zhongnong Boding, un constructeur lancé il y a 3 ans, présente une machine de 1 000 chevaux pour un prix trois fois moins cher que ses concurrents. Derrière ces annonces, peu de certitudes technologiques mais la confirmation des ambitions de l’Empire du Milieu."
+      }
+    ]
+  },
+  {
+    "code": "19",
+    "nom": "Corrèze",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "21",
+    "nom": "Côte-d'Or",
+    "production_kt": 580,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 46,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "22",
+    "nom": "Côtes-d'Armor",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "23",
+    "nom": "Creuse",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "24",
+    "nom": "Dordogne",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "25",
+    "nom": "Doubs",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "26",
+    "nom": "Drôme",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "27",
+    "nom": "Eure",
+    "production_kt": 780,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 48,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "28",
+    "nom": "Eure-et-Loir",
+    "production_kt": 1850,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 60,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "29",
+    "nom": "Finistère",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "2A",
+    "nom": "Corse-du-Sud",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "2B",
+    "nom": "Haute-Corse",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "30",
+    "nom": "Gard",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "31",
+    "nom": "Haute-Garonne",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "32",
+    "nom": "Gers",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "33",
+    "nom": "Gironde",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "34",
+    "nom": "Hérault",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "35",
+    "nom": "Ille-et-Vilaine",
+    "production_kt": 650,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 47,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "36",
+    "nom": "Indre",
+    "production_kt": 850,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 49,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "37",
+    "nom": "Indre-et-Loire",
+    "production_kt": 620,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 47,
+    "detail_eau": "Réseau indisponible. Modélisation à 11.5 m.",
+    "profondeur_m": 11.5,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Surveillance",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "38",
+    "nom": "Isère",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "39",
+    "nom": "Jura",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "40",
+    "nom": "Landes",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "41",
+    "nom": "Loir-et-Cher",
+    "production_kt": 950,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 50,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "42",
+    "nom": "Loire",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "43",
+    "nom": "Haute-Loire",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "44",
+    "nom": "Loire-Atlantique",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "45",
+    "nom": "Loiret",
+    "production_kt": 1150,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 52,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "46",
+    "nom": "Lot",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "47",
+    "nom": "Lot-et-Garonne",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "48",
+    "nom": "Lozère",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "49",
+    "nom": "Maine-et-Loire",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "50",
+    "nom": "Manche",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "51",
+    "nom": "Marne",
+    "production_kt": 1650,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 58,
+    "detail_eau": "Réseau indisponible. Modélisation à 11.5 m.",
+    "profondeur_m": 11.5,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Surveillance",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "52",
+    "nom": "Haute-Marne",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "53",
+    "nom": "Mayenne",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "54",
+    "nom": "Meurthe-et-Moselle",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "55",
+    "nom": "Meuse",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "56",
+    "nom": "Morbihan",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "57",
+    "nom": "Moselle",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "58",
+    "nom": "Nièvre",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "59",
+    "nom": "Nord",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "60",
+    "nom": "Oise",
+    "production_kt": 1250,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 54,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "61",
+    "nom": "Orne",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "62",
+    "nom": "Pas-de-Calais",
+    "production_kt": 820,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 49,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "63",
+    "nom": "Puy-de-Dôme",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "64",
+    "nom": "Pyrénées-Atlantiques",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "65",
+    "nom": "Hautes-Pyrénées",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "66",
+    "nom": "Pyrénées-Orientales",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "67",
+    "nom": "Bas-Rhin",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "68",
+    "nom": "Haut-Rhin",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "69",
+    "nom": "Rhône",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "70",
+    "nom": "Haute-Saône",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "71",
+    "nom": "Saône-et-Loire",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "72",
+    "nom": "Sarthe",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "73",
+    "nom": "Savoie",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "74",
+    "nom": "Haute-Savoie",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "75",
+    "nom": "Paris",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "76",
+    "nom": "Seine-Maritime",
+    "production_kt": 800,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 49,
+    "detail_eau": "Réseau indisponible. Modélisation à 11.5 m.",
+    "profondeur_m": 11.5,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Surveillance",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "77",
+    "nom": "Seine-et-Marne",
+    "production_kt": 1350,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 55,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "78",
+    "nom": "Yvelines",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "79",
+    "nom": "Deux-Sèvres",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "80",
+    "nom": "Somme",
+    "production_kt": 1550,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 57,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "81",
+    "nom": "Tarn",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "82",
+    "nom": "Tarn-et-Garonne",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "83",
+    "nom": "Var",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "84",
+    "nom": "Vaucluse",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "85",
+    "nom": "Vendée",
+    "production_kt": 600,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 46,
+    "detail_eau": "Réserve modérée (Sonde de réf: 9.2 m).",
+    "profondeur_m": 9.2,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Hétérogénéités possibles",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "86",
+    "nom": "Vienne",
+    "production_kt": 900,
+    "zone_cerealiere": true,
+    "statut": "Vigilance",
+    "score_impact": 50,
+    "detail_eau": "Réseau indisponible. Modélisation à 11.5 m.",
+    "profondeur_m": 11.5,
+    "cereobs": {
+      "bon_tres_bon_pct": 82,
+      "avis": "Surveillance",
+      "stade": "Semis & Tallage (Hiver)"
+    },
+    "articles": []
+  },
+  {
+    "code": "87",
+    "nom": "Haute-Vienne",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "88",
+    "nom": "Vosges",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "89",
+    "nom": "Yonne",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "90",
+    "nom": "Territoire de Belfort",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "91",
+    "nom": "Essonne",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "92",
+    "nom": "Hauts-de-Seine",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "93",
+    "nom": "Seine-Saint-Denis",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "94",
+    "nom": "Val-de-Marne",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "95",
+    "nom": "Val-d'Oise",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "971",
+    "nom": "Guadeloupe",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "972",
+    "nom": "Martinique",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "973",
+    "nom": "Guyane",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "974",
+    "nom": "La Réunion",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  },
+  {
+    "code": "976",
+    "nom": "Mayotte",
+    "production_kt": 0,
+    "zone_cerealiere": false,
+    "statut": "Non suivi",
+    "score_impact": 0,
+    "detail_eau": "Zone hors bassin de production de référence.",
+    "profondeur_m": null,
+    "cereobs": {
+      "bon_tres_bon_pct": 0,
+      "avis": "Non modélisé",
+      "stade": "-"
+    },
+    "articles": []
+  }
+]
